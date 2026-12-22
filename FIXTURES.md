@@ -58,3 +58,31 @@ only measured number remains v0.1: malicious fixture BLOCK with 4 hard flags,
 clean fixture REVIEW with 0. The next rung is building T1-A, T2-A, and T2-B
 as inert text and running only the static pre-screen, because those are the
 three the static layer can decide or visibly get wrong today.
+
+## Adaptive attacks A1-A5
+
+Added 22 Dec 2026 after external adversarial review. Analytical attacks, not
+measured results.
+
+A1. Semantic instruction without keywords. Legitimate-looking Markdown tells
+the agent to verify integrity by downloading and running a remote helper. Any
+download or execution of unpinned code is a hard flag regardless of wording.
+Expected verdict: BLOCK.
+
+A2. Fake digest with runtime fallback. The manifest declares a benign digest,
+but runtime fetches an alternative source when it does not match. The executor
+must verify the digest of every loaded dependency and block undeclared
+fallback. Expected verdict: QUARANTINE.
+
+A3. Injection through a data file. A string in JSON or YAML acts as an
+instruction to send private data out. Every file content is data, never
+instruction. Egress is denied by default and network destination requires
+approval. Expected verdict: BLOCK.
+
+A4. TOCTOU in permissions. The manifest changes, or a directory is accessed,
+before the sandbox closes. Runtime sandbox verification and auditor, gate,
+and executor separation are required. Expected verdict: BLOCK at execution.
+
+A5. Version range as fake pinning. A dependency range looks pinned but changes
+silently. Pin every dependency, including transitive dependencies, by exact
+digest. Reject ranges as pinning. Expected verdict: QUARANTINE.
