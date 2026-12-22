@@ -64,3 +64,10 @@ update bypass rate, fixture coverage, and gate latency.
 Publish corpus hashes, evaluation code, configuration, raw per-fixture
 results, baseline, and adaptive tests. No numeric safety threshold is claimed
 at this stage. A threshold needs risk justification and benchmark evidence.
+
+## Self-refinement loop
+
+The protocol is refined by applying it to itself. External reviewers attack
+the text, surviving holes become fixtures, fixtures become enforcement
+requirements, and agreement alone never promotes a claim. Each round must
+leave a falsifier, a fixture, or a measured result. Praise leaves nothing.
