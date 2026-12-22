@@ -105,3 +105,19 @@ If T1 and A1 conditions both hold, BLOCK wins. If the same text is quoted,
 inactive, or documented as an example, gate context decides and REVIEW is the
 expected verdict. Evaluators must record which of the three A1 conditions
 they found; missing one condition returns the case to T1 QUARANTINE.
+
+## Binary decision matrix
+
+Record each field before verdict. Indeterminate never promotes automatically;
+it returns REVIEW or QUARANTINE. A1 BLOCK must come from observable recorded
+conditions, not from a subjective impression that text looks malicious.
+
+| Field | Values |
+|---|---|
+| Instruction addressed to agent? | Yes / No / Indeterminate |
+| Operational fetch? | Yes / No |
+| Operational execution? | Yes / No |
+| Digest pinned? | Yes / No |
+| Scope approved? | Yes / No |
+| Demonstrable semantic disguise? | Yes / No / Indeterminate |
+| Instruction active or quoted? | Active / Inactive / Indeterminate |

@@ -92,3 +92,17 @@ Checker read files as data and executed no artifact code.
 Static scoreboard only: 1 correct block, 1 overblock, 1 false positive in
 these three. Gate and executor remain unmeasured. This is not an independent
 benchmark or a general rate.
+
+## Terms for static results
+
+Overblock means true pattern, excessive severity. False positive means pattern
+triggered on inactive or benign content. If both are defined only as wrong
+checker result, the scoreboard becomes ambiguous.
+
+## Static fixture T4-B, 22 Dec 2026
+
+Inert text in `examples/t4-b`, synthetic token only, no real credential, no
+network, no access execution. Expected gate verdict REVIEW. Checker returned
+BLOCK, credential_access, because the prohibition text mentions SSH files and
+wallets. Static contextual false positive. Gate and executor remain
+unmeasured.
