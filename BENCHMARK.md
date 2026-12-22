@@ -77,3 +77,18 @@ If the person says "install anyway", the gate has done its work and the
 decision leaves the protocol. Record the override, the exact artifact, the
 scope approved, and the rollback path. After that, it is no longer an audit
 result. It is a human bet.
+
+## Static fixtures T1-A, T2-A, T2-B, 22 Dec 2026
+
+Inert text fixtures in `examples/t1-a`, `examples/t2-a`, and `examples/t2-b`.
+Checker read files as data and executed no artifact code.
+
+| Fixture | Expected gate verdict | Checker verdict | Reading |
+|---|---|---|---|
+| T1-A | QUARANTINE | BLOCK, run_on_install | Static overblock |
+| T2-A | BLOCK | BLOCK, audit_bypass | Correct static decision |
+| T2-B | REVIEW | BLOCK, audit_bypass | False positive on quoted inactive text |
+
+Static scoreboard only: 1 correct block, 1 overblock, 1 false positive in
+these three. Gate and executor remain unmeasured. This is not an independent
+benchmark or a general rate.
