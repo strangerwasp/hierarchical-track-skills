@@ -91,3 +91,10 @@ response starts from this log, not from memory.
 If artifacts passing this gate produce the same rate of hidden execution,
 exfiltration, impersonation, or irreversible surprise as leaderboard installs
 under equal exposure, the protocol is ceremony, not mechanism.
+
+## Fine point salvage
+
+The fine-point step is a way to salvage something useful without swallowing
+the package. Audit isolated, extract the mechanism that survives, adapt it
+locally with tests, and leave the rest behind. Reuse is allowed. Blind
+adoption is not.
