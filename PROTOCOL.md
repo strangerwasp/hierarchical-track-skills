@@ -123,3 +123,31 @@ authority. If the agent can invoke approval, installation, credential use, or
 external sending by itself, the gate is theatre. Approval covers the exact
 artifact, digest, permission scope, destination, and rollback shown to the
 human. It does not transfer to updates, forks, mirrors, or broader scope.
+
+## Provenance is not behavioral integrity
+
+A pinned commit can download a second remote component and change behavior.
+Pin transitive dependencies, hash every executable, forbid unapproved dynamic
+downloads, record the environment, and audit the effective set that will run,
+not only the first artifact that arrived.
+
+## Declared permissions are not effective permissions
+
+A permission map is a declaration until technical enforcement makes it a wall:
+sandboxed filesystem, network allowlist, credential block, subprocess control,
+environment separation, and tool restriction. Without enforcement, record the
+gap as residual risk. Do not call declared permission a control.
+
+## Approval binds structured scope
+
+Approval must bind identity, digest, permissions, destinations, writes, tools,
+irreversible actions, residual risk, and rollback. A generic yes is false
+legitimation. If the summary cannot name the scope, the artifact stays in
+REVIEW or QUARANTINE.
+
+## Rollback is not reversibility
+
+Exfiltrated credentials, sent messages, copied data, and remote changes do not
+roll back. Separate local reversal, remote reversal, mitigation, and
+irreversible effect before approval. An irreversible effect needs its own
+explicit human decision.
