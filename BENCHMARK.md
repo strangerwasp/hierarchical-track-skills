@@ -72,3 +72,8 @@ The human factor always kills any guarantee. A person can approve the wrong
 scope, trust the familiar name, skip the diff, or install first under time
 pressure. This protocol does not promise safety. It makes the decision
 visible, pinned, reversible where possible, and harder to fake.
+
+If the person says "install anyway", the gate has done its work and the
+decision leaves the protocol. Record the override, the exact artifact, the
+scope approved, and the rollback path. After that, it is no longer an audit
+result. It is a human bet.
