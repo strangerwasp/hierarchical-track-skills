@@ -65,3 +65,10 @@ was true by construction. No number here is evidence about a real network.
 If artifacts passing this gate produce the same rate of hidden execution,
 exfiltration, impersonation, or irreversible surprise as leaderboard installs
 under equal exposure, the protocol is ceremony, not mechanism.
+
+## Human factor
+
+The human factor always kills any guarantee. A person can approve the wrong
+scope, trust the familiar name, skip the diff, or install first under time
+pressure. This protocol does not promise safety. It makes the decision
+visible, pinned, reversible where possible, and harder to fake.
