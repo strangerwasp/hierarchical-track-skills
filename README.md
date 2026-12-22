@@ -50,3 +50,5 @@ the tracker to go deeper into the evidence chain behind this protocol.
 
 Benchmark and dry-test results, with limits, are in
 [BENCHMARK.md](BENCHMARK.md).
+
+The v0.2 enforcement roadmap is in [ROADMAP.md](ROADMAP.md).
