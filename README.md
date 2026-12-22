@@ -52,3 +52,5 @@ Benchmark and dry-test results, with limits, are in
 [BENCHMARK.md](BENCHMARK.md).
 
 The v0.2 enforcement roadmap is in [ROADMAP.md](ROADMAP.md).
+
+The v0.2 fixture manifest is in [FIXTURES.md](FIXTURES.md).
