@@ -39,3 +39,11 @@ the exact scope.
 
 See `PROTOCOL.md` for the gate and `checker.py` for a deterministic static
 pre-screen. The checker never executes artifact code.
+
+## Origin
+
+This protocol is the complementary artifact-security chain for the
+[Hierarchical Evidence Tracker](https://github.com/strangerwasp/hierarchical-evidence-tracker).
+The tracker audits claims across scales. Hierarchical Track Skills audits
+skills and other artifacts that want installation or execution rights. Read
+the tracker to go deeper into the evidence chain behind this protocol.
