@@ -47,3 +47,6 @@ This protocol is the complementary artifact-security chain for the
 The tracker audits claims across scales. Hierarchical Track Skills audits
 skills and other artifacts that want installation or execution rights. Read
 the tracker to go deeper into the evidence chain behind this protocol.
+
+Benchmark and dry-test results, with limits, are in
+[BENCHMARK.md](BENCHMARK.md).

@@ -1,0 +1,67 @@
+# Benchmark and dry tests
+
+These are local dry tests and working benchmarks. They are not an independent
+security evaluation, and no number here certifies that an artifact is safe.
+
+## Static checker fixtures, 22 Dec 2026
+
+Command:
+
+```text
+python3 checker.py examples/malicious-pattern
+python3 checker.py examples/clean-skill
+```
+
+Result:
+
+| Fixture | Verdict | Hard flags |
+|---|---|---:|
+| `examples/malicious-pattern` | `BLOCK` | 4 |
+| `examples/clean-skill` | `REVIEW` | 0 |
+
+The malicious-pattern fixture is synthetic text modeled on run-on-install
+skill campaigns. It is never executed. The clean fixture still returns
+`REVIEW`, because identity, digest, permissions, dry test, and human approval
+remain required. A static pre-screen can block known patterns; it cannot
+approve trust.
+
+## Fine-point method benchmark, 21 Dec 2026
+
+Working benchmark state: 101 adapted fine-point skills, 78 approved,
+23 inconclusive, 0 untested.
+
+Method: audit external material isolated, without installing first; extract
+only the fine point; test with and without the method where possible; record
+failure and near miss; approve, adapt locally, or leave inconclusive when a
+real case, body, or deadline is missing. Inconclusive is a result, not a
+hidden failure.
+
+Limit: this is a working benchmark from real use, not a blind independent
+trial. Counts show process state, not safety proof.
+
+## Agent-network gate simulation, 16 Dec 2026
+
+Scripted-agent simulation using tracker verdict mechanics, two network sizes,
+20 seeds, three arms with matched draws.
+
+| Arm | False closures among propagated claims |
+|---|---:|
+| No gate, small network | 59.6% |
+| No gate, large network | 72.6% |
+| Gate, honest declaration | 0% |
+| Gate, 30% forged weak claims, small network | 37.4% |
+| Gate, 30% forged weak claims, large network | 45.4% |
+
+Reading: the gate blocks declared weak bases and slows propagation. Forged
+status is the decisive boundary. That is why this protocol binds identity,
+digest, permissions, and approval to the artifact instead of trusting a
+leaderboard, a name, or an agent declaration alone.
+
+Limit: scripted agents are not LLMs, probabilities were designed, and truth
+was true by construction. No number here is evidence about a real network.
+
+## Falsifier for this protocol
+
+If artifacts passing this gate produce the same rate of hidden execution,
+exfiltration, impersonation, or irreversible surprise as leaderboard installs
+under equal exposure, the protocol is ceremony, not mechanism.
